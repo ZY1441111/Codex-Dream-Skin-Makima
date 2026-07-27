@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "preset-makima-control-halo",
+  "name": "支配之环 · 玛奇玛",
+  "brandSubtitle": "CODEX DREAM SKIN",
+  "tagline": "在赤红与金环之间，保持冷静与掌控。",
+  "projectPrefix": "选择项目 · ",
+  "projectLabel": "◉  选择项目",
+  "statusText": "CONTROL HALO ONLINE",
+  "quote": "CALM IS A FORM OF CONTROL",
+  "image": "background.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.76,
+    "focusY": 0.32,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "palette": {
+    "accent": "#D8A531"
+  },
+  "colors": {
+    "background": "#090B0F",
+    "panel": "#160B12",
+    "panelAlt": "#211017",
+    "accent": "#D8A531",
+    "accentAlt": "#E8BB62",
+    "secondary": "#B84B37",
+    "highlight": "#5B1019",
+    "text": "#F1E9DE",
+    "muted": "#B9A99D",
+    "line": "rgba(216, 165, 49, .26)"
+  },
+  "decorations": {
+    "hero": {
+      "image": "control-emblem.png",
+      "side": "right",
+      "showOn": "home",
+      "opacity": 0.12,
+      "scale": 0.82
+    },
+    "corner": {
+      "image": "chain-ornament.png",
+      "side": "right",
+      "showOn": "all",
+      "opacity": 0.24,
+      "scale": 0.9
+    },
+    "sidebar": {
+      "image": "makima-medallion.png",
+      "showOn": "home",
+      "opacity": 0.18,
+      "scale": 0.82
+    }
+  },
+  "promoTitle": "Codex Dream Skin",
+  "promoSub": "支配之环 · 玛奇玛",
+  "promoUrl": "https://github.com/ZY1441111/Codex-Dream-Skin-Makima"
+}
